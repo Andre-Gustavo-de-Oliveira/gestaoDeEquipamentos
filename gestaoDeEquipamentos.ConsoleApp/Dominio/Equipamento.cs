@@ -1,4 +1,4 @@
-namespace GestaoDeEquipamentos.ConsoleApp.Dominio;
+namespace gestaoDeEquipamentos.ConsoleApp.Dominio;
 
 public class Equipamento
 {
